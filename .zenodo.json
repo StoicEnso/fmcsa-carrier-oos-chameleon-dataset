@@ -1,0 +1,40 @@
+{
+  "title": "FMCSA Carrier Out-of-Service and Chameleon Signals Dataset (50-State Cohort)",
+  "upload_type": "dataset",
+  "description": "<p>Reproducible 50-state aggregate CSV from a curated cohort of 151 U.S.-domiciled FMCSA motor carrier snapshots, deduplicated by USDOT number.</p><p>Cohort totals: Vehicle out-of-service (24-month) 3,708 / 19,817 qualifying inspections (18.71%); Driver out-of-service (24-month) 251 / 34,514 qualifying inspections (0.73%); 4 carriers with authority notices and 14 carriers with shared-contact flags.</p><p>Canonical study and interactive charts: <a href=\"https://dotverdict.com/research/carrier-oos-chameleon-report\">DOT Verdict Carrier OOS Report</a>. Live CSV endpoint: <a href=\"https://dotverdict.com/api/research/carrier-oos-chameleon.csv\">carrier-oos-chameleon.csv</a>.</p><p>Maintained by Luli Labs Limited (UK Company No. 16050221), an independent public-record platform not affiliated with USDOT, FMCSA, DOL, or USCG and not an FCRA consumer reporting agency.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "publication_date": "2026-12-19",
+  "creators": [
+    {
+      "name": "DOT Verdict (Luli Labs Limited)",
+      "affiliation": "Luli Labs Limited (UK Co. 16050221), London, GB"
+    }
+  ],
+  "keywords": [
+    "fmcsa",
+    "usdot",
+    "motor-carrier",
+    "trucking",
+    "freight",
+    "out-of-service",
+    "chameleon-carrier",
+    "safety-inspections",
+    "compliance",
+    "open-data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://dotverdict.com/research/carrier-oos-chameleon-report",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://github.com/StoicEnso/fmcsa-carrier-oos-chameleon-dataset",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Upstream U.S. federal datasets (FMCSA) remain public domain. Curated cohort only; deterministic shared phone or address flags are screening signals, not findings of fraud."
+}
