@@ -20,6 +20,10 @@ Live CSV source endpoint: `https://dotverdict.com/api/research/carrier-oos-chame
 - Remote MCP endpoint (Streamable HTTP, read-only): `https://dotverdict.com/mcp`
 - Companion MIT MCP connector repo: [StoicEnso/dotverdict-mcp](https://github.com/StoicEnso/dotverdict-mcp)
 
+## Official Mirrors
+
+- Kaggle (CC BY 4.0): [FMCSA Carrier OOS & Chameleon Dataset (50 States)](https://www.kaggle.com/datasets/ihusan00/fmcsa-carrier-oos-and-chameleon-dataset-50-states)
+
 ## Video Walkthroughs
 
 Channel: [DOT Verdict on YouTube (`@DOTVerdictApp`)](https://www.youtube.com/channel/UCxuMt1G4PA9EmKrhXNvaj5Q)
