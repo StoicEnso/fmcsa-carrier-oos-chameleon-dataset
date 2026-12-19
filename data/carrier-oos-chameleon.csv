@@ -1,0 +1,51 @@
+state_code,state_name,carrier_records,vehicle_inspections_24m,vehicle_oos_24m,vehicle_oos_pct,driver_inspections_24m,driver_oos_24m,driver_oos_pct,authority_notice_carriers,shared_contact_flag_carriers
+AL,Alabama,3,210,42,20.00,378,4,1.06,1,0
+AK,Alaska,3,62,1,1.61,123,0,0.00,0,0
+AZ,Arizona,3,0,0,,0,0,,0,0
+AR,Arkansas,3,11139,2563,23.01,20286,159,0.78,0,0
+CA,California,3,0,0,,0,0,,0,1
+CO,Colorado,3,0,0,,0,0,,0,0
+CT,Connecticut,3,0,0,,0,0,,0,0
+DE,Delaware,3,0,0,,0,0,,0,0
+FL,Florida,3,164,18,10.98,484,0,0.00,0,0
+GA,Georgia,3,429,88,20.51,958,3,0.31,1,0
+HI,Hawaii,3,0,0,,0,0,,0,0
+ID,Idaho,3,0,0,,0,0,,0,1
+IL,Illinois,2,0,0,,0,0,,0,0
+IN,Indiana,3,77,7,9.09,91,0,0.00,0,0
+IA,Iowa,3,305,61,20.00,553,10,1.81,0,0
+KS,Kansas,3,0,0,,0,0,,0,0
+KY,Kentucky,3,0,0,,0,0,,0,0
+LA,Louisiana,3,40,0,0.00,43,0,0.00,0,1
+ME,Maine,3,1,0,,1,0,,0,1
+MD,Maryland,3,0,0,,0,0,,0,1
+MA,Massachusetts,3,0,0,,0,0,,0,0
+MI,Michigan,3,675,141,20.89,1287,14,1.09,1,0
+MN,Minnesota,3,0,0,,0,0,,0,0
+MS,Mississippi,3,0,0,,0,0,,0,1
+MO,Missouri,3,0,0,,0,0,,0,0
+MT,Montana,3,48,13,27.08,162,1,0.62,0,0
+NE,Nebraska,3,0,0,,0,0,,0,1
+NV,Nevada,3,19,4,,30,1,3.33,0,0
+NH,New Hampshire,3,0,0,,0,0,,0,1
+NJ,New Jersey,3,0,0,,1,0,,0,0
+NM,New Mexico,3,0,0,,0,0,,0,1
+NY,New York,3,2,0,,10,0,,0,0
+NC,North Carolina,3,1004,25,2.49,1394,6,0.43,0,0
+ND,North Dakota,3,0,0,,0,0,,0,0
+OH,Ohio,4,301,29,9.63,704,3,0.43,0,0
+OK,Oklahoma,3,0,0,,0,0,,0,0
+OR,Oregon,3,940,201,21.38,1385,6,0.43,0,0
+PA,Pennsylvania,3,579,53,9.15,628,7,1.11,0,0
+RI,Rhode Island,3,1,0,,1,0,,1,1
+SC,South Carolina,3,0,0,,0,0,,0,1
+SD,South Dakota,3,0,0,,0,0,,0,0
+TN,Tennessee,3,1796,119,6.63,2054,6,0.29,0,0
+TX,Texas,5,812,151,18.60,1519,16,1.05,0,0
+UT,Utah,3,617,87,14.10,1199,8,0.67,0,1
+VT,Vermont,3,0,0,,0,0,,0,0
+VA,Virginia,3,178,45,25.28,470,3,0.64,0,1
+WA,Washington,2,203,32,15.76,416,2,0.48,0,0
+WV,West Virginia,3,0,0,,0,0,,0,0
+WI,Wisconsin,3,215,28,13.02,337,2,0.59,0,0
+WY,Wyoming,3,0,0,,0,0,,0,1
