@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "FMCSA Carrier Out-of-Service and Chameleon Signals Dataset (50-State Cohort)"
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Luli Labs Limited (DOT Verdict)"
+    website: "https://dotverdict.com"
+    address: "27 Old Gloucester Street"
+    city: "London"
+    post-code: "WC1N 3AX"
+    country: "GB"
+license: CC-BY-4.0
+url: "https://dotverdict.com/research/carrier-oos-chameleon-report"
+repository-code: "https://github.com/StoicEnso/fmcsa-carrier-oos-chameleon-dataset"
+date-released: "2026-12-19"
+version: "1.0.0"
