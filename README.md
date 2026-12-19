@@ -1,5 +1,7 @@
 # FMCSA Carrier Out-of-Service & Chameleon Signals Dataset (50-State Cohort)
 
+![Top 15 US Freight States: Active Carriers and Vehicle OOS Benchmarks](charts/dotverdict-15-state-freight-oos-hubs-1200x675.png)
+
 Reproducible state-level aggregate CSV from a curated cohort of `151` U.S.-domiciled FMCSA motor carrier snapshots across `50` states, deduplicated by USDOT number.
 
 Canonical study and interactive charts: [Carrier Out-of-Service Rates and Chameleon Signals](https://dotverdict.com/research/carrier-oos-chameleon-report)
@@ -18,7 +20,32 @@ Live CSV source endpoint: `https://dotverdict.com/api/research/carrier-oos-chame
 - Cancellation alerts guide: [FMCSA BMC-35 Cancellation Alerts](https://dotverdict.com/guides/fmcsa-bmc-35-cancellation-alerts)
 - Live MCP & API documentation: [dotverdict.com/docs](https://dotverdict.com/docs)
 - Remote MCP endpoint (Streamable HTTP, read-only): `https://dotverdict.com/mcp`
+- Google A2A Agent Card (live JSON): `https://dotverdict.com/.well-known/agent.json`
 - Companion MIT MCP connector repo: [StoicEnso/dotverdict-mcp](https://github.com/StoicEnso/dotverdict-mcp)
+
+## Top 15 Commercial Freight States (Live State Hubs, `v1.1.0`)
+
+Separate from the `151`-carrier curated cohort CSV below, the live state freight hubs cover the Top 15 U.S. commercial trucking states totaling `687,500` estimated active carriers (`62.9%` of the `1,093,200` 50-state estimate) with vehicle OOS benchmarks versus the `21.9%` 50-state mean:
+
+| State | Active Carriers (Est.) | Vehicle OOS Benchmark | State Hub |
+| :- | -: | -: | :- |
+| Texas (`TX`) | 112,500 | 23.4% | [dotverdict.com/states/texas](https://dotverdict.com/states/texas) |
+| California (`CA`) | 92,400 | 24.6% | [dotverdict.com/states/california](https://dotverdict.com/states/california) |
+| Florida (`FL`) | 64,200 | 21.9% | [dotverdict.com/states/florida](https://dotverdict.com/states/florida) |
+| Illinois (`IL`) | 54,800 | 22.9% | [dotverdict.com/states/illinois](https://dotverdict.com/states/illinois) |
+| Georgia (`GA`) | 44,100 | 22.4% | [dotverdict.com/states/georgia](https://dotverdict.com/states/georgia) |
+| New York (`NY`) | 39,800 | 23.8% | [dotverdict.com/states/new-york](https://dotverdict.com/states/new-york) |
+| Ohio (`OH`) | 38,900 | 21.6% | [dotverdict.com/states/ohio](https://dotverdict.com/states/ohio) |
+| Pennsylvania (`PA`) | 37,600 | 22.3% | [dotverdict.com/states/pennsylvania](https://dotverdict.com/states/pennsylvania) |
+| New Jersey (`NJ`) | 36,400 | 24.1% | [dotverdict.com/states/new-jersey](https://dotverdict.com/states/new-jersey) |
+| North Carolina (`NC`) | 34,200 | 21.9% | [dotverdict.com/states/north-carolina](https://dotverdict.com/states/north-carolina) |
+| Michigan (`MI`) | 28,600 | 22.5% | [dotverdict.com/states/michigan](https://dotverdict.com/states/michigan) |
+| Indiana (`IN`) | 27,400 | 21.7% | [dotverdict.com/states/indiana](https://dotverdict.com/states/indiana) |
+| Tennessee (`TN`) | 26,300 | 21.5% | [dotverdict.com/states/tennessee](https://dotverdict.com/states/tennessee) |
+| Virginia (`VA`) | 25,400 | 22.0% | [dotverdict.com/states/virginia](https://dotverdict.com/states/virginia) |
+| Washington (`WA`) | 24,900 | 22.7% | [dotverdict.com/states/washington](https://dotverdict.com/states/washington) |
+
+These 15 hubs combine the core 10 states (`TX`, `CA`, `FL`, `IL`, `GA`, `OH`, `PA`, `NC`, `IN`, `NJ`) with the 5 expansion states (`NY`, `MI`, `TN`, `VA`, `WA`). Active carrier estimates and state OOS benchmarks are reference hub figures and are never pooled into the `151`-carrier CSV denominators above.
 
 ## Official Mirrors
 
@@ -36,6 +63,7 @@ Channel: [DOT Verdict on YouTube (`@DOTVerdictApp`)](https://www.youtube.com/cha
 
 | File | Description |
 | :- | :- |
+| `charts/dotverdict-15-state-freight-oos-hubs-1200x675.png` | Top 15 US freight states active carriers and vehicle OOS benchmark chart (1200x675 PNG) |
 | `data/carrier-oos-chameleon.csv` | 50-state aggregate table across 151 curated FMCSA carrier records |
 | `scripts/analyze.py` | Zero-dependency Python script printing cohort totals and top-10 inspected states |
 | `LICENSE` | Creative Commons Attribution 4.0 International (CC BY 4.0) |
