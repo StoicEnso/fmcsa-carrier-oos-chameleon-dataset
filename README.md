@@ -13,6 +13,13 @@ Live CSV source endpoint: `https://dotverdict.com/api/research/carrier-oos-chame
 - Driver out-of-service (24-month): `251` / `34,514` qualifying inspections (`0.73%`)
 - Deterministic flags in stored snapshots: `4` carriers with authority notices, `14` carriers with shared-contact flags
 
+## Related Live Guides & Remote MCP
+
+- Cancellation alerts guide: [FMCSA BMC-35 Cancellation Alerts](https://dotverdict.com/guides/fmcsa-bmc-35-cancellation-alerts)
+- Live MCP & API documentation: [dotverdict.com/docs](https://dotverdict.com/docs)
+- Remote MCP endpoint (Streamable HTTP, read-only): `https://dotverdict.com/mcp`
+- Companion MIT MCP connector repo: [StoicEnso/dotverdict-mcp](https://github.com/StoicEnso/dotverdict-mcp)
+
 ## File Inventory
 
 | File | Description |
