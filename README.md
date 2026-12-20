@@ -18,6 +18,9 @@ Live CSV source endpoint: `https://dotverdict.com/api/research/carrier-oos-chame
 ## Related Live Guides & Remote MCP
 
 - Cancellation alerts guide: [FMCSA BMC-35 Cancellation Alerts](https://dotverdict.com/guides/fmcsa-bmc-35-cancellation-alerts)
+- Remote MCP setup guide (FMCSA, OSHA & USCG): [FMCSA Remote MCP Server Guide](https://dotverdict.com/guides/fmcsa-remote-mcp-server)
+- Chameleon carrier checker: [Shared-Contact & Reincarnation Screening Tool](https://dotverdict.com/chameleon-carrier-checker)
+- Commercial compliance services: [DOT Compliance Services & Carrier Monitoring](https://dotverdict.com/dot-compliance-services)
 - Live MCP & API documentation: [dotverdict.com/docs](https://dotverdict.com/docs)
 - Remote MCP endpoint (Streamable HTTP, read-only): `https://dotverdict.com/mcp`
 - Google A2A Agent Card (live JSON): `https://dotverdict.com/.well-known/agent.json`
